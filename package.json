@@ -1,0 +1,19 @@
+{
+  "name": "agentcron-backend",
+  "version": "1.0.0",
+  "description": "x402-powered persistent cron scheduler for AI agents",
+  "main": "src/index.js",
+  "dependencies": {
+    "@coinbase/x402": "2.1.0",
+    "@supabase/supabase-js": "^2.49.4",
+    "@x402/core": "2.10.0",
+    "@x402/evm": "2.10.0",
+    "@x402/express": "2.10.0",
+    "@x402/extensions": "2.10.0",
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
